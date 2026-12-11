@@ -4,8 +4,8 @@ print('Enter the lengths of the three segments to check if they can form a trian
 print('-=-' * 10)
 
 # Colors
-GREEN = '\033[92m'
-RED = '\033[91m'
+GREEN = '\033[4;30;42m'
+RED = '\033[4;33;41m'
 YELLOW = '\033[93m'
 RESET = '\033[0m'
 
